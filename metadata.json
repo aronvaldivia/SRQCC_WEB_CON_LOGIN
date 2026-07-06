@@ -1,0 +1,6 @@
+{
+  "name": "Club Campestre",
+  "description": "Landing page moderna y premium para un club campestre familiar con secciones Hero y Bienvenida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

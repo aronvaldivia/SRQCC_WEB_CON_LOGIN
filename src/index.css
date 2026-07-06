@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  /* Custom Forest Colors */
+  --color-forest-950: #081a12;
+  --color-forest-900: #0f2b1d;
+  --color-forest-800: #163a29;
+  --color-forest-700: #1e4b36;
+  --color-forest-600: #2a6147;
+  --color-forest-500: #397a5a;
+
+  /* Custom Cream Colors */
+  --color-cream-50: #faf8f5;
+  --color-cream-100: #f5f0e6;
+  --color-cream-200: #e8ded0;
+  --color-cream-300: #d6c6b2;
+
+  /* Custom Gold Colors */
+  --color-gold-300: #f3d790;
+  --color-gold-400: #e5bf67;
+  --color-gold-500: #d4aa48;
+  --color-gold-600: #b88d33;
+  --color-gold-700: #946d23;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #1a2e26;
+    background-color: #faf8f5;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Gold Gradient Text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f3d790 0%, #d4aa48 50%, #b88d33 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(90deg, #d4aa48 0%, #fff2d1 50%, #d4aa48 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.border-gold-gradient {
+  border-image: linear-gradient(to right, #d4aa48, #f3d790, #b88d33) 1;
+}
+
+.bg-forest-gradient {
+  background: linear-gradient(180deg, rgba(15, 43, 29, 0.85) 0%, rgba(8, 26, 18, 0.95) 100%);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(15, 43, 29, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 191, 103, 0.18);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 170, 72, 0.15);
+}
+
